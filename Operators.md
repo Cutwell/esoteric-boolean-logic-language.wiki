@@ -2,7 +2,7 @@ BooleanFu syntax is inspired by popular esoteric programming languages, such as 
 Similarly to other esoteric language, the number of operators is limited, forcing users to program with limited resources. 
 The purpose of BooleanFu is to encourage creation of lowest level programming, where developers construct circuit simulations, with only a minor layer of abstraction. 
 
-|Symbol: |  Function:  |        Pass(no bits): | Outputs:      |       Examplar Syntax: |
+|Symbol: |  Function:  |        Pass(no bits): | Outputs:      |       Exemplar Syntax: |
 |:---:|:---:|:---:|:---:|:---:|
 |^        |  and             |  2            |  1bit               |  ```([A][B]^)``` |
 |¬        |  not             |  1            |  1bit               |  ```([A]¬)``` |
