@@ -1,4 +1,4 @@
-Circuits are described by series of functions. Each function has access to the full stack above it. Functions at a given depth are run sequentially, using post-order tree traversal. 
+Circuits are described by series of functions. Each function has access to the full stack above it. Functions at a given depth are run sequentially, using in-order tree traversal. 
 
 1. Declare any values to be used within the function. 
     - Declared values exist only within the local scope, and are removed from the declared_values stack once you exit the scope.
