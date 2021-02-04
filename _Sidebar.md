@@ -1,7 +1,7 @@
 # Quick Reference
 
 |Symbol: |  Function: |  Exemplar Syntax: |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|
 |^        |  and             | ```([A][B]^)``` |
 |¬        |  not             | ```([A]¬)``` |
 |v        |  or              | ```([A][B]v)``` |
